@@ -1,6 +1,6 @@
 # NIL PORTÉ NOGUERAS
 
-**Computer  Engineering Student | Software Engineering**
+**Computer Engineering Student | Software Engineering**
 
 Facultat d'Informàtica de Barcelona (FIB) · Universitat Politècnica de Catalunya (UPC)
 
@@ -31,12 +31,12 @@ Track: Software Engineering
 
 ## SELECTED PROJECTS
 
-[**Mandelbrot — OpenMP Task Decomposition**](https://github.com/nil-porte/mandelbrot-openmp)
+[**Mandelbrot — OpenMP Task Decomposition**](https://github.com/nil-porte/mandelbrot-openmp)  
 *C · OpenMP · Parallel Computing*
 
 Implemented and compared five task-based parallelization strategies for Mandelbrot computation, analyzing their performance, scalability and load balancing.
 
-[**Maat — Autonomous Game-Playing Agent**](https://github.com/nil-porte/eda-game-agent)
+[**Maat — Autonomous Game-Playing Agent**](https://github.com/nil-porte/eda-game-agent)  
 *C++ · Algorithms*
 
 Developed a rule-based agent using BFS pathfinding, heuristic target selection and recursive backtracking to solve combinatorial puzzles.
