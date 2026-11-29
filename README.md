@@ -23,7 +23,7 @@ I'm currently exploring software engineering internships and research opportunit
 **Universitat Politècnica de Catalunya (UPC)**  
 Barcelona School of Informatics (FIB)
 
-Bachelor's Degree in Informatics Engineering  
+Bachelor's Degree in Computer Engineering  
 Track: Software Engineering  
 *2024 – Expected 2028*
 
