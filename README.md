@@ -20,12 +20,12 @@ I'm currently exploring software engineering internships and research opportunit
 
 ## EDUCATION
 
-**Universitat Politècnica de Catalunya (UPC)**
-\Barcelona School of Informatics (FIB)
+**Universitat Politècnica de Catalunya (UPC)**  
+Barcelona School of Informatics (FIB)
 
-Bachelor's Degree in Informatics Engineering
-\Track: Software Engineering
-\*2024 – Expected 2028*
+Bachelor's Degree in Informatics Engineering  
+Track: Software Engineering  
+*2024 – Expected 2028*
 
 ---
 
@@ -45,15 +45,15 @@ Developed a rule-based agent using BFS pathfinding, heuristic target selection a
 
 ## TECHNICAL SKILLS
 
-**Programming:** C++, C, Java, SQL
-**Tools & Systems:** Linux, Git, OpenMP, Paraver
+**Programming:** C++, C, Java, SQL  
+**Tools & Systems:** Linux, Git, OpenMP, Paraver  
 **Areas of Interest:** Software Engineering, Systems Programming, Cybersecurity
 
 ---
 
 ## EXPERIENCE
 
-**Whitewater Rafting and Canyoning Guide — Tim Aventura**
+**Whitewater Rafting and Canyoning Guide — Tim Aventura**  
 *Summers 2023–2026*
 
 Guided groups during outdoor activities, developing teamwork, communication and decision-making skills in demanding environments.
